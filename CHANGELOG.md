@@ -11,6 +11,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- [#91](https://github.com/green-code-initiative/creedengo-android-java/issues/91) Declare the plugin languages (`requiredForLanguages`) so analyses no longer fail on SonarQube 10.4+
+- [#118](https://github.com/green-code-initiative/creedengo-android-java/issues/118) Name the Gradle suffixes setting `sonar.groovy_gradle.file.suffixes` so EC5001 (Fat App) runs again on SonarQube 10.4+
+- Upgrade `sonar-packaging-maven-plugin` to 1.25.1.3002
+
 ### Deleted
 
 ## [2.0.0] - 2025-07-15
