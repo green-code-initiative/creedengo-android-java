@@ -226,8 +226,11 @@
 					<pluginName>${project.name}</pluginName>
 					<pluginClass>io.creedengo.CreedengoRulesPlugin</pluginClass>
 					<sonarLintSupported>true</sonarLintSupported>
-					<sonarQubeMinVersion>${sonarqube.version}</sonarQubeMinVersion>
+					<pluginApiMinVersion>${sonarqube.version}</pluginApiMinVersion>
 					<jreMinVersion>${java.version}</jreMinVersion>
+					<!-- Since SonarQube 10.4 the scanner downloads plugins on demand: without this list the plugin is loaded
+					before the Java analyzer it depends on, and every analysis fails with NoClassDefFoundError (issue #91) -->
+					<requiredForLanguages>java,xml,groovy_gradle</requiredForLanguages>
 					<!-- TODO : commented because plugin not loaded in SONAR if required version of java plugin is not installed -->
 					<!-- TODO : check how to resolve it (how to force this version in SonarQube installation) -->
 					<!--<requirePlugins>java:${sonarjava.version}</requirePlugins> -->

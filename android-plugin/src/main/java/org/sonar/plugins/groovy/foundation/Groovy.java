@@ -32,7 +32,9 @@ public class Groovy extends AbstractLanguage {
   public static final String KEY = "groovy_gradle";
   public static final String NAME = "Groovy (Gradle)";
   public static final String PROFILE_NAME = "Creedengo (Android Gradle)";
-  public static final String FILE_SUFFIXES_KEY = "sonar.gradle.file.suffixes";
+  // Since SonarQube 10.4 the scanner detects languages before downloading plugins,
+  // using the "sonar.<language key>.file.suffixes" setting
+  public static final String FILE_SUFFIXES_KEY = "sonar." + KEY + ".file.suffixes";
   static final String DEFAULT_FILE_SUFFIXES = ".gradle";
 
   /** Settings of the plugin. */

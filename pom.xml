@@ -52,7 +52,7 @@
 
 		<sonar-plugin-api-impl.version>9.7.1.62043</sonar-plugin-api-impl.version>
 		<sonar.analyzerCommons.version>2.1.0.1111</sonar.analyzerCommons.version>
-		<sonar-packaging.version>1.21.0.505</sonar-packaging.version>
+		<sonar-packaging.version>1.25.1.3002</sonar-packaging.version>
 		<sonar.skipDependenciesPackaging>true</sonar.skipDependenciesPackaging>
 		<maven-shade-plugin.version>3.4.1</maven-shade-plugin.version>
     
